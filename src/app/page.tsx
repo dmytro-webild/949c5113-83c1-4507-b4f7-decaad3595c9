@@ -68,7 +68,7 @@ export default function LandingPage() {
           href: "https://farmnseagrill.com",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/tables-chairs-arranged-empty-coffee-shop_107420-96463.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/tables-chairs-arranged-empty-coffee-shop_107420-96463.jpg?_wi=1"
       imageAlt="Farm 'n Sea Grill dining interior"
       mediaAnimation="slide-up"
       avatars={[
@@ -148,7 +148,7 @@ export default function LandingPage() {
           description: "Perfect for intimate gatherings and special celebrations.",
           bentoComponent: "reveal-icon",
           icon: Users,
-          imageSrc: "http://img.b2bpic.net/free-photo/tables-chairs-arranged-empty-coffee-shop_107420-96463.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tables-chairs-arranged-empty-coffee-shop_107420-96463.jpg?_wi=2",
           imageAlt: "elegant restaurant dining interior warm lighting",
         },
         {
@@ -156,7 +156,7 @@ export default function LandingPage() {
           description: "Handcrafted drinks designed to pair perfectly with your meal.",
           bentoComponent: "reveal-icon",
           icon: Coffee,
-          imageSrc: "http://img.b2bpic.net/free-photo/tasty-salmon-with-herbs-close-up_23-2148516890.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tasty-salmon-with-herbs-close-up_23-2148516890.jpg?_wi=1",
           imageAlt: "gourmet seafood platter presentation",
         },
         {
@@ -164,7 +164,7 @@ export default function LandingPage() {
           description: "Thoughtfully prepared plant-based dishes for every palate.",
           bentoComponent: "reveal-icon",
           icon: Leaf,
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-food-concept-arrangement_23-2148510909.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-food-concept-arrangement_23-2148510909.jpg?_wi=1",
           imageAlt: "grilled steak with fresh vegetables",
         },
       ]}
@@ -184,37 +184,37 @@ export default function LandingPage() {
           id: "m1",
           name: "Seafood Platter",
           price: "R280",
-          imageSrc: "http://img.b2bpic.net/free-photo/tasty-salmon-with-herbs-close-up_23-2148516890.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tasty-salmon-with-herbs-close-up_23-2148516890.jpg?_wi=2",
         },
         {
           id: "m2",
           name: "Prime Steak Grill",
           price: "R260",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-food-concept-arrangement_23-2148510909.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-food-concept-arrangement_23-2148510909.jpg?_wi=2",
         },
         {
           id: "m3",
           name: "Organic Garden Vegan",
           price: "R210",
-          imageSrc: "http://img.b2bpic.net/free-photo/seafood-salad-with-green-red-leaf-lettuce_140725-2575.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/seafood-salad-with-green-red-leaf-lettuce_140725-2575.jpg?_wi=1",
         },
         {
           id: "m4",
           name: "Catch of the Day",
           price: "R240",
-          imageSrc: "http://img.b2bpic.net/free-photo/tasty-salmon-with-herbs-close-up_23-2148516890.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tasty-salmon-with-herbs-close-up_23-2148516890.jpg?_wi=3",
         },
         {
           id: "m5",
           name: "Grilled Chicken Platter",
           price: "R220",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-food-concept-arrangement_23-2148510909.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-food-concept-arrangement_23-2148510909.jpg?_wi=3",
         },
         {
           id: "m6",
           name: "Roasted Vegetable Fusion",
           price: "R200",
-          imageSrc: "http://img.b2bpic.net/free-photo/seafood-salad-with-green-red-leaf-lettuce_140725-2575.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/seafood-salad-with-green-red-leaf-lettuce_140725-2575.jpg?_wi=2",
         },
       ]}
       title="Our Signature Dishes"
